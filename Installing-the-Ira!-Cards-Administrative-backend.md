@@ -14,7 +14,7 @@ Firstly, log in to the machine and ensure that your server is connected to the i
 
 A successful test should look similar to this, no need to worry about the numbers, this is just an indication of the connection strength.
 
-![Ping Test Example Output](https://github.com/OtagoPolytechnic/LanguageCards/blob/master/ping_test_output.png)
+![Ping Test Example Output](https://github.com/OtagoPolytechnic/LanguageCards/blob/master/Wiki Images/ping_test_output.png)
 
 Now that we’re connected, we can download and install updates to the machine. This ensures that the machine is operating with the most current versions of software that we’ll use to deploy the code. Run the following commands:
 
@@ -59,7 +59,7 @@ ls
 
 You could expect the output to look similar to this. This verifies that all the files were downloaded successfully.
 
-![List Directory Example Output](https://github.com/OtagoPolytechnic/LanguageCards/blob/master/ls_output.png)
+![List Directory Example Output](https://github.com/OtagoPolytechnic/LanguageCards/blob/master/Wiki Images/ls_output.png)
 
 ### **Testing the server is operational**
 
@@ -67,7 +67,7 @@ With the files properly downloaded, we can test that they are properly configure
 
 `sudo python manage.py runserver ip_address:8000`
 
-![Run Server Example Output](https://github.com/OtagoPolytechnic/LanguageCards/blob/master/runserver_output.png)
+![Run Server Example Output](https://github.com/OtagoPolytechnic/LanguageCards/blob/master/Wiki Images/runserver_output.png)
 
 Verify that the server is running by using another computer. Open a web browser such as Google Chrome, Safari, or Internet Explorer, and enter the address of your server.
 
@@ -75,7 +75,7 @@ Eg http://10.25.1.59:8000/admin
 
 You should be greeted with the Django admin page!
 
-![Django Admin Welcome Page](https://github.com/OtagoPolytechnic/LanguageCards/blob/master/admin_welcome.png)
+![Django Admin Welcome Page](https://github.com/OtagoPolytechnic/LanguageCards/blob/master/Wiki Images/admin_welcome.png)
 
 ### **Using the admin interface to manage Word Records**
 
@@ -95,7 +95,7 @@ Enter your desired username and press enter.
 You will then be prompted for your desired email address.
 The final step is to enter your password. You will be asked to enter your password twice, the second time as a confirmation of the first.
 
-![Create SuperUser Example Output](https://github.com/OtagoPolytechnic/LanguageCards/blob/master/createsuperuser.png)
+![Create SuperUser Example Output](https://github.com/OtagoPolytechnic/LanguageCards/blob/master/Wiki Images/createsuperuser.png)
 
 Execute the same command as previous to temporarily run the server.
 
@@ -105,15 +105,15 @@ Execute the same command as previous to temporarily run the server.
 
 Reload the admin page, and enter your credentials as created in the previous step.
 
-![Admin Home](https://github.com/OtagoPolytechnic/LanguageCards/blob/master/admin_welcome.png)
+![Admin Home](https://github.com/OtagoPolytechnic/LanguageCards/blob/master/Wiki Images/admin_welcome.png)
 
 From here you can view and edit Users and Groups. By clicking on Users you can see a list of Users currently in the system. Feel free to remove or add any as you see fit.
 
-![View Users](https://github.com/OtagoPolytechnic/LanguageCards/blob/master/view_users.png)
+![View Users](https://github.com/OtagoPolytechnic/LanguageCards/blob/master/Wiki Images/view_users.png)
 
 If you wanted to add accounts that staff can use to manage the data you can click the “Add” button next to Users, and follow the prompts.
 
-![Add User](https://github.com/OtagoPolytechnic/LanguageCards/blob/master/add_user.png)
+![Add User](https://github.com/OtagoPolytechnic/LanguageCards/blob/master/Wiki Images/add_user.png)
 
 ### **Viewing Word Records**
 
@@ -121,15 +121,15 @@ More importantly the admin interface allows you to view Word Records and their t
 
 You can view the existing Words by clicking on “Word records”.
 
-![Admin Home Page](https://github.com/OtagoPolytechnic/LanguageCards/blob/master/admin_homepage.png)
+![Admin Home Page](https://github.com/OtagoPolytechnic/LanguageCards/blob/master/Wiki Images/admin_homepage.png)
 
-![View Word Records](https://github.com/OtagoPolytechnic/LanguageCards/blob/master/view_word_records_all.png)
+![View Word Records](https://github.com/OtagoPolytechnic/LanguageCards/blob/master/Wiki Images/view_word_records_all.png)
 
 From here it is possible to search for a particular word using the Search Bar at the top of the Results Page.
 
 You can also filter words depending on their language.
 
-![View Words per Language](https://github.com/OtagoPolytechnic/LanguageCards/blob/master/view_word_records_maori.png)
+![View Words per Language](https://github.com/OtagoPolytechnic/LanguageCards/blob/master/Wiki Images/view_word_records_maori.png)
 
 ### **Editing Word Records**
 
