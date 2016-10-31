@@ -2,11 +2,11 @@ This guide will allow you to copy the files for the backend to your own server, 
 
 The ‘backend’ of an app is an administrative tool that makes the data available for apps to fetch. It allows you to edit items and descriptions, add items, and delete them also. It is essentially a way to manage the database that the app uses.
 
-**Prerequisites:**
+### **Prerequisites:**
 * Git Repository – this is where the files for the backend and also the code-base for the app are located. The files for the IRA cards app are located here: [https://github.com/OtagoPolytechnic/LanguageCards.git](https://github.com/OtagoPolytechnic/LanguageCards.git) Alternatively, the backend files can be downloaded directly to the machine.
 * A web server that is connected to the internet, and is visible to devices outside its own network. This guide is for deploying to a server that is running an Ubuntu 14.04 Operating System.
 
-**Preparing the server for code deployment**
+### **Preparing the server for code deployment**
 
 Firstly, log in to the machine and ensure that your server is connected to the internet. A quick ping test can ensure full connectivity. Enter the following commands at the prompt, press Ctrl+C to stop the test:
 
@@ -41,7 +41,7 @@ sudo pip install django
 sudo pip install djangorestframework
 ```
 
-**Downloading files from GitHub**
+### **Downloading files from GitHub**
 
 After all the packages are installed properly, we can shift our focus to downloading the files from the GitHub repository. Run the following command to download the admin folder directly to your machine.
 
@@ -77,7 +77,7 @@ You should be greeted with the Django admin page!
 
 ![Django Admin Welcome Page](https://github.com/OtagoPolytechnic/LanguageCards/blob/master/admin_welcome.png)
 
-**Using the admin interface to manage Word Records**
+### **Using the admin interface to manage Word Records**
 
 The Django interface is an extremely powerful tool to help manage your information. From here you can view all the database records, add and remove them, and even edit existing items.
 
@@ -101,7 +101,7 @@ Execute the same command as previous to temporarily run the server.
 
 `sudo python manage.py runserver ip_address:8000`
 
-**Using the Admin Interface**
+### **Using the Admin Interface**
 
 Reload the admin page, and enter your credentials as created in the previous step.
 
@@ -115,7 +115,7 @@ If you wanted to add accounts that staff can use to manage the data you can clic
 
 ![Add User](https://github.com/OtagoPolytechnic/LanguageCards/blob/master/add_user.png)
 
-**Viewing Word Records**
+### **Viewing Word Records**
 
 More importantly the admin interface allows you to view Word Records and their translations. These are the direct translations that show up in the mobile app. 
 
@@ -131,6 +131,6 @@ You can also filter words depending on their language.
 
 ![View Words per Language](https://github.com/OtagoPolytechnic/LanguageCards/blob/master/view_word_records_maori.png)
 
-**Editing Word Records**
+### **Editing Word Records**
 
 By clicking the “Add Word Record” button, you can create new words and their translations. You can also select if the word is ‘published’ or not. This determines whether the word will be shown on the app.
