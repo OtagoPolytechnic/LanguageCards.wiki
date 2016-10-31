@@ -7,5 +7,10 @@ The ‘backend’ of an app is an administrative tool that makes the data availa
 * A web server that is connected to the internet, and is visible to devices outside its own network. This guide is for deploying to a server that is running an Ubuntu 14.04 Operating System.
 
 **Preparing the server for code deployment**
-Firstly, log in to the machine and ensure that your server is connected to the internet. A quick ping test can ensure full connectivity. Enter the following commands at the prompt:
+
+Firstly, log in to the machine and ensure that your server is connected to the internet. A quick ping test can ensure full connectivity. Enter the following commands at the prompt, press Ctrl+C to stop the test:
+
+`ping www.google.com`
+
 A successful test should look similar to this, no need to worry about the numbers, this is just an indication of the connection strength.
+
