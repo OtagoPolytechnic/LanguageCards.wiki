@@ -7,6 +7,7 @@ The app allows the user to swipe between cards each with the Original word and t
 The card also features a button that when pressed allows the user to hear the pronunciation of the word.
 
 To install the application : 
+** Note that this tutorial was completed using a Samsung Galaxy S5. The process on other devices may differ slightly than below.
 
 - Download the apk on to your computer by clicking on the following link :  https://github.com/OtagoPolytechnic/LanguageCards/releases/download/1.0/IraCards.IraCards-Signed.apk
 
