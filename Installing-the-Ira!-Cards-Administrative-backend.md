@@ -24,7 +24,8 @@ You may be asked to enter your login details again, this is the system checking 
 
 After the packages have been updated (this may take a few minutes, depending on connection speed and updates to be installed), we can begin installing the tools we need to deploy the backend. We will use a similar command as last time, apart from this time we specify which package to download and install. This is the same as fetching an app off the App Store.
 
-```sudo apt-get install python
+```
+sudo apt-get install python
 sudo apt-get install python-pip
 sudo apt-get install subversion
 ```
@@ -35,7 +36,8 @@ It’s important to check that pip is installed successfully, so a quick command
 
 After a successful install of these packages, we can use pip to install more packages that are more specific and integral to running our backend. 
 
-```sudo pip install django
+```
+sudo pip install django
 sudo pip install djangorestframework
 ```
 
@@ -54,3 +56,81 @@ ls
 cd admin
 ls
 ```
+
+You could expect the output to look similar to this. This verifies that all the files were downloaded successfully.
+
+![List Directory Example Output](https://github.com/OtagoPolytechnic/LanguageCards/blob/master/ls_output.png)
+
+**Testing the server is operational**
+
+With the files properly downloaded, we can test that they are properly configured. You will need to know your server’s IP address. 
+
+`sudo python manage.py runserver ip_address:8000`
+
+![Run Server Example Output](https://github.com/OtagoPolytechnic/LanguageCards/blob/master/runserver_output.png)
+
+Verify that the server is running by using another computer. Open a web browser such as Google Chrome, Safari, or Internet Explorer, and enter the address of your server.
+
+Eg http://10.25.1.59:8000/admin
+
+You should be greeted with the Django admin page!
+
+![Django Admin Welcome Page](https://github.com/OtagoPolytechnic/LanguageCards/blob/master/admin_welcome.png)
+
+**Using the admin interface to manage Word Records**
+
+The Django interface is an extremely powerful tool to help manage your information. From here you can view all the database records, add and remove them, and even edit existing items.
+
+http://ip_address:8000/admin
+
+To use the admin interface we’ll need an administrative account. We can make those through the server, and you can create as many as you wish. Think about who will be maintaining the data, or you may wish to create just one user that multiple people can use. 
+
+Head to the server console window. To add a superuser account for admin access, we’ll need to stop running the test server temporarily. Press Ctrl+C to stop the server.
+
+Next run the following commands to add a superuser, and enter the new credentials when prompted.
+
+`sudo python manage.py createsuperuser`
+
+Enter your desired username and press enter. 
+You will then be prompted for your desired email address.
+The final step is to enter your password. You will be asked to enter your password twice, the second time as a confirmation of the first.
+
+![Create SuperUser Example Output](https://github.com/OtagoPolytechnic/LanguageCards/blob/master/createsuperuser.png)
+
+Execute the same command as previous to temporarily run the server.
+
+`sudo python manage.py runserver ip_address:8000`
+
+**Using the Admin Interface**
+
+Reload the admin page, and enter your credentials as created in the previous step.
+
+![Admin Home](https://github.com/OtagoPolytechnic/LanguageCards/blob/master/admin_welcome.png)
+
+From here you can view and edit Users and Groups. By clicking on Users you can see a list of Users currently in the system. Feel free to remove or add any as you see fit.
+
+![View Users](https://github.com/OtagoPolytechnic/LanguageCards/blob/master/view_users.png)
+
+If you wanted to add accounts that staff can use to manage the data you can click the “Add” button next to Users, and follow the prompts.
+
+![Add User](https://github.com/OtagoPolytechnic/LanguageCards/blob/master/add_user.png)
+
+**Viewing Word Records**
+
+More importantly the admin interface allows you to view Word Records and their translations. These are the direct translations that show up in the mobile app. 
+
+You can view the existing Words by clicking on “Word records”.
+
+![Admin Home Page](https://github.com/OtagoPolytechnic/LanguageCards/blob/master/admin_homepage.png)
+
+![View Word Records](https://github.com/OtagoPolytechnic/LanguageCards/blob/master/view_word_records_all.png)
+
+From here it is possible to search for a particular word using the Search Bar at the top of the Results Page.
+
+You can also filter words depending on their language.
+
+![View Words per Language](https://github.com/OtagoPolytechnic/LanguageCards/blob/master/view_word_records_maori.png)
+
+**Editing Word Records**
+
+By clicking the “Add Word Record” button, you can create new words and their translations. You can also select if the word is ‘published’ or not. This determines whether the word will be shown on the app.
