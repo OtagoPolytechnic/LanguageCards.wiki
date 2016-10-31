@@ -61,7 +61,7 @@ You could expect the output to look similar to this. This verifies that all the 
 
 ![List Directory Example Output](https://github.com/OtagoPolytechnic/LanguageCards/blob/master/ls_output.png)
 
-**Testing the server is operational**
+### **Testing the server is operational**
 
 With the files properly downloaded, we can test that they are properly configured. You will need to know your server’s IP address. 
 
